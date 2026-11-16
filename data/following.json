@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-13T06:50:55.309Z",
+  "updatedAt": "2026-11-16T06:37:38.031Z",
   "periodDays": 7,
   "blogs": [
     {
@@ -17,12 +17,6 @@
       "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
       "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html",
       "published": "2026-11-13T00:08:29Z"
-    },
-    {
-      "blog": "潮流周刊",
-      "title": "第289期 - 南京李志",
-      "url": "https://weekly.tw93.fun/posts/289/",
-      "published": "Mon, 09 Nov 2026 00:00:00 GMT"
     }
   ]
 }
