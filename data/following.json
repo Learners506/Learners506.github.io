@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T06:37:38.031Z",
+  "updatedAt": "2026-11-17T07:59:06.467Z",
   "periodDays": 7,
   "blogs": [
     {
@@ -12,6 +12,12 @@
     }
   ],
   "items": [
+    {
+      "blog": "潮流周刊",
+      "title": "第290期 - 见到李志",
+      "url": "https://weekly.tw93.fun/posts/290/",
+      "published": "Mon, 16 Nov 2026 00:00:00 GMT"
+    },
     {
       "blog": "阮一峰的网络日志",
       "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
