@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:10:55.334Z",
+  "updatedAt": "2026-12-04T01:09:34.788Z",
   "periodDays": 7,
   "blogs": [
     {
@@ -13,16 +13,16 @@
   ],
   "items": [
     {
+      "blog": "阮一峰的网络日志",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "published": "2026-12-04T00:08:05Z"
+    },
+    {
       "blog": "潮流周刊",
       "title": "第292期 - 亚运公园",
       "url": "https://weekly.tw93.fun/posts/292/",
       "published": "Mon, 30 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "blog": "阮一峰的网络日志",
-      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-      "url": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-      "published": "2026-11-27T00:10:30Z"
     }
   ]
 }
