@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:46:52.417Z",
+  "updatedAt": "2026-12-25T06:11:59.754Z",
   "periodDays": 7,
   "blogs": [
     {
@@ -13,16 +13,16 @@
   ],
   "items": [
     {
+      "blog": "阮一峰的网络日志",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "published": "2026-12-25T00:21:46Z"
+    },
+    {
       "blog": "潮流周刊",
       "title": "第295期 - 年度美食",
       "url": "https://weekly.tw93.fun/posts/295/",
       "published": "Mon, 21 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "blog": "阮一峰的网络日志",
-      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-      "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-      "published": "2026-12-18T00:12:18Z"
     }
   ]
 }
